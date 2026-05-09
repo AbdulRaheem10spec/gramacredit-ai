@@ -1,0 +1,4 @@
+borrower_name,occupation,monthly_income,monthly_expenses,existing_emi,loan_amount,loan_purpose,collateral,repayment_history
+Ravi Kumar,Farmer,30000,18000,4000,100000,Crop loan,Land document,Good
+Ayesha Banu,Small shop owner,45000,25000,8000,200000,Shop expansion,Gold,Average
+Mahesh,Daily wage worker,18000,14000,3000,75000,Two-wheeler loan,None,Weak
